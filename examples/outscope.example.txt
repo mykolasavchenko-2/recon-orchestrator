@@ -1,0 +1,3 @@
+# Out-of-scope hosts (and their subdomains) are removed after enumeration
+vpn.example.com
+legacy.example.org

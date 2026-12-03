@@ -1,0 +1,4 @@
+# One entry per line. Subdomains are included automatically.
+# "*.example.com" and "example.com" are equivalent.
+example.com
+*.example.org

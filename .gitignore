@@ -1,0 +1,13 @@
+# Never commit scan results or client data
+recon/
+output/
+results/
+*.log
+scope*.txt
+!examples/scope.example.txt
+outscope*.txt
+*.conf
+!examples/*.conf
+jwt-cracked.txt
+.DS_Store
+!examples/outscope.example.txt
